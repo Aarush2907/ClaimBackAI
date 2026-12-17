@@ -1,0 +1,13 @@
+{
+  "fictional": true,
+  "case_id": "CB06",
+  "company_id": "NEX",
+  "ticket_id": "TKT-CB06",
+  "customer_alias": "Fictional Customer CB06",
+  "as_of_date": "2026-11-11",
+  "complaint": "Customer claims laptop was purchased recently and failed; no documentation.",
+  "requested_outcome": "Refund",
+  "documents": [
+    "support_conversations/CB06.csv"
+  ]
+}

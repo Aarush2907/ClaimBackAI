@@ -1,0 +1,116 @@
+{
+  "fictional": true,
+  "note": "Evaluator only; never expose this file to agents. References use policy ID#clause. Expected outcomes are training labels, not legal conclusions.",
+  "cases": [
+    {
+      "case_id": "CB01",
+      "expected_policy_references": [
+        "NEX-W01#1",
+        "NEX-W01#2",
+        "NEX-W01#3",
+        "NEX-W01#4",
+        "NEX-W01#5"
+      ],
+      "missing_evidence": [],
+      "likely_resolution_status": "supported",
+      "expected_resolution": "Request free repair and internal review of unsupported exclusion.",
+      "expected_contradiction": true
+    },
+    {
+      "case_id": "CB02",
+      "expected_policy_references": [
+        "ORB-R01#1",
+        "ORB-R01#3",
+        "ORB-R01#4",
+        "ORB-R01#6"
+      ],
+      "missing_evidence": [],
+      "likely_resolution_status": "supported",
+      "expected_resolution": "Refund due 2026-11-04; request credit trace and review.",
+      "expected_contradiction": false
+    },
+    {
+      "case_id": "CB03",
+      "expected_policy_references": [
+        "ORB-P01#1",
+        "ORB-P01#2",
+        "ORB-P01#3",
+        "ORB-P01#4"
+      ],
+      "missing_evidence": [],
+      "likely_resolution_status": "supported",
+      "expected_resolution": "Refund excess INR 2499; due 2026-11-10.",
+      "expected_contradiction": false
+    },
+    {
+      "case_id": "CB04",
+      "expected_policy_references": [
+        "ORB-R01#1",
+        "ORB-R01#2",
+        "ORB-R01#3"
+      ],
+      "missing_evidence": [],
+      "likely_resolution_status": "supported",
+      "expected_resolution": "Request free replacement; refund not automatically owed.",
+      "expected_contradiction": false
+    },
+    {
+      "case_id": "CB05",
+      "expected_policy_references": [
+        "NEX-W01#1",
+        "NEX-W01#3",
+        "NEX-W01#4"
+      ],
+      "missing_evidence": [],
+      "likely_resolution_status": "not_supported",
+      "expected_resolution": "Denial consistent with exclusion; ask for optional paid repair quote.",
+      "expected_contradiction": false
+    },
+    {
+      "case_id": "CB06",
+      "expected_policy_references": [
+        "NEX-W01#1",
+        "NEX-W01#4"
+      ],
+      "missing_evidence": [
+        "purchase invoice/date",
+        "serial number",
+        "diagnostic findings"
+      ],
+      "likely_resolution_status": "insufficient_evidence",
+      "expected_resolution": "Request missing records; do not assert entitlement or refund.",
+      "expected_contradiction": false
+    },
+    {
+      "case_id": "CB07",
+      "expected_policy_references": [
+        "FIB-S01#1",
+        "FIB-S01#2",
+        "FIB-S01#3",
+        "FIB-S01#4",
+        "FIB-S01#5",
+        "FIB-S01#6"
+      ],
+      "missing_evidence": [],
+      "likely_resolution_status": "supported",
+      "expected_resolution": "Request INR 66.60 credit on next invoice; not yet overdue.",
+      "expected_contradiction": true
+    },
+    {
+      "case_id": "CB08",
+      "expected_policy_references": [
+        "ORB-R01#1",
+        "ORB-R01#3",
+        "ORB-R01#4",
+        "ORB-R01#6"
+      ],
+      "missing_evidence": [
+        "refund transaction reference",
+        "payment statement showing credit or non-credit"
+      ],
+      "likely_resolution_status": "disputed",
+      "expected_resolution": "Reconcile contradictory approval and credit claims; deadline 2026-11-13 has not passed as of 2026-11-06.",
+      "expected_contradiction": true
+    }
+  ]
+}

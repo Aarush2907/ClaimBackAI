@@ -1,0 +1,5 @@
+FICTIONAL SUPPORTING RECORD
+Case: CB05
+Document ID: CB05-diagnostic
+Ticket: TKT-CB05
+Authorised inspection NX-D05: serial NX-CB05; liquid corrosion directly caused short circuit; no manufacturing defect found.

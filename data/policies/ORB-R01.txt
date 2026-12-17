@@ -1,0 +1,14 @@
+FICTIONAL TRAINING POLICY — NOT REAL TERMS OR LEGAL ADVICE
+Company: ORB
+Policy ID: ORB-R01
+Version: 1.0
+Effective date: 2026-01-01
+Title: Returns and refunds
+Business days: Monday–Friday; ignore holidays for this exercise. Count from the day after the triggering event. All dates/times IST.
+
+1. For electronics, report a delivered defect within 7 calendar days after delivery; ordinary change-of-mind returns are not covered.
+2. Provide order invoice, delivery date, ticket and evidence of defect (photo, video or inspection record); lack of evidence warrants a request for it.
+3. Verified delivered defects qualify for free replacement; refund if replacement unavailable or customer and support agree to refund.
+4. Approved refunds must be credited to the original payment method within 7 business days after approval; proof of credit is required to establish completion.
+5. Customer-caused damage after delivery is excluded when supported by evidence.
+6. Support acknowledges within 2 business days; decides complete claims within 5 business days; overdue refunds or disputed decisions may be escalated to internal review, due within 5 business days.

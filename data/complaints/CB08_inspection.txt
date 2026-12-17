@@ -1,0 +1,5 @@
+FICTIONAL SUPPORTING RECORD
+Case: CB08
+Document ID: CB08-inspection
+Ticket: TKT-CB08
+Delivery 2026-11-02; defect confirmed 2026-11-04; replacement unavailable.

@@ -1,0 +1,3 @@
+fictional,ticket_id,timestamp_ist,speaker,message
+true,TKT-CB06,2026-11-10T10:00+05:30,Customer,"Laptop broke; bought it sometime this year, please refund."
+true,TKT-CB06,2026-11-11T10:00+05:30,Agent,"Please supply invoice, serial and diagnostic report."

@@ -1,0 +1,5 @@
+FICTIONAL SUPPORTING RECORD
+Case: CB04
+Document ID: CB04-inspection
+Ticket: TKT-CB04
+Delivery 2026-11-07; inspection 2026-11-09 confirms manufacturing charging port defect, no misuse.

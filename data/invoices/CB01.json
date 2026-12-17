@@ -1,0 +1,15 @@
+{
+  "fictional": true,
+  "document_id": "INV-CB01",
+  "company_id": "NEX",
+  "case_id": "CB01",
+  "customer_alias": "Fictional Customer CB01",
+  "invoice_date": "2026-03-12",
+  "order_id": "ORD-CB01",
+  "item": "Nexora N14 laptop",
+  "serial_number": "NX-CB01",
+  "amount_inr": 64990,
+  "currency": "INR",
+  "payment_reference": "TX-CB01-A",
+  "subscription_active": null
+}

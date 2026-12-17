@@ -1,0 +1,12 @@
+FICTIONAL TRAINING POLICY — NOT REAL TERMS OR LEGAL ADVICE
+Company: ORB
+Policy ID: ORB-P01
+Version: 1.0
+Effective date: 2026-01-01
+Title: Duplicate payments
+Business days: Monday–Friday; ignore holidays for this exercise. Count from the day after the triggering event. All dates/times IST.
+
+1. A duplicate payment is two settled debits for the same order where only one payment is owed. Pending authorisations do not qualify until settled.
+2. Provide order invoice, two transaction references, amounts and settlement evidence; redacted statements are acceptable.
+3. Once duplicate settlement is verified, return the excess to the original payment method within 5 business days of verification.
+4. Support acknowledges within 2 business days; verification decision within 5 business days of complete records; escalate disputed or overdue cases to internal review within 5 business days.

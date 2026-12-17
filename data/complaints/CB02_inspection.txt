@@ -1,0 +1,5 @@
+FICTIONAL SUPPORTING RECORD
+Case: CB02
+Document ID: CB02-inspection
+Ticket: TKT-CB02
+Delivered 2026-10-22; defect confirmed 2026-10-26.

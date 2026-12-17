@@ -1,0 +1,15 @@
+{
+  "fictional": true,
+  "document_id": "INV-CB08",
+  "company_id": "ORB",
+  "case_id": "CB08",
+  "customer_alias": "Fictional Customer CB08",
+  "invoice_date": "2026-11-01",
+  "order_id": "ORD-CB08",
+  "item": "USB-C dock",
+  "serial_number": null,
+  "amount_inr": 5999,
+  "currency": "INR",
+  "payment_reference": "TX-CB08-A",
+  "subscription_active": null
+}

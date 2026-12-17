@@ -1,0 +1,65 @@
+[
+  {
+    "company_id": "NEX",
+    "fictional": true,
+    "levels": [
+      {
+        "level": 1,
+        "email": "support.nex@example.com",
+        "purpose": "Initial support"
+      },
+      {
+        "level": 2,
+        "email": "review.nex@example.com",
+        "purpose": "Internal review"
+      },
+      {
+        "level": 3,
+        "email": "escalations.nex@example.com",
+        "purpose": "Final internal escalation"
+      }
+    ]
+  },
+  {
+    "company_id": "ORB",
+    "fictional": true,
+    "levels": [
+      {
+        "level": 1,
+        "email": "support.orb@example.com",
+        "purpose": "Initial support"
+      },
+      {
+        "level": 2,
+        "email": "review.orb@example.com",
+        "purpose": "Internal review"
+      },
+      {
+        "level": 3,
+        "email": "escalations.orb@example.com",
+        "purpose": "Final internal escalation"
+      }
+    ]
+  },
+  {
+    "company_id": "FIB",
+    "fictional": true,
+    "levels": [
+      {
+        "level": 1,
+        "email": "support.fib@example.com",
+        "purpose": "Initial support"
+      },
+      {
+        "level": 2,
+        "email": "review.fib@example.com",
+        "purpose": "Internal review"
+      },
+      {
+        "level": 3,
+        "email": "escalations.fib@example.com",
+        "purpose": "Final internal escalation"
+      }
+    ]
+  }
+]

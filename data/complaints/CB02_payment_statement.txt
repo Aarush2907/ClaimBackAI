@@ -1,0 +1,5 @@
+FICTIONAL SUPPORTING RECORD
+Case: CB02
+Document ID: CB02-payment_statement
+Ticket: TKT-CB02
+Original debit INR 11999 settled; no refund credit through 2026-11-09.

@@ -1,0 +1,15 @@
+{
+  "fictional": true,
+  "document_id": "INV-CB02",
+  "company_id": "ORB",
+  "case_id": "CB02",
+  "customer_alias": "Fictional Customer CB02",
+  "invoice_date": "2026-10-20",
+  "order_id": "ORD-CB02",
+  "item": "Wireless monitor",
+  "serial_number": null,
+  "amount_inr": 11999,
+  "currency": "INR",
+  "payment_reference": "TX-CB02-A",
+  "subscription_active": null
+}

@@ -1,0 +1,5 @@
+fictional,ticket_id,timestamp_ist,speaker,message
+true,TKT-CB08,2026-11-03T10:00+05:30,Customer,Delivered 2 November; dock defective.
+true,TKT-CB08,2026-11-04T11:00+05:30,Agent A,Defect confirmed; replacement unavailable; refund approved INR 5999.
+true,TKT-CB08,2026-11-05T14:00+05:30,Agent B,No refund was approved; case closed.
+true,TKT-CB08,2026-11-06T09:00+05:30,Agent C,Refund already credited; cannot provide reference.

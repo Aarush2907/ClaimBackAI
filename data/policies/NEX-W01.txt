@@ -1,0 +1,14 @@
+FICTIONAL TRAINING POLICY — NOT REAL TERMS OR LEGAL ADVICE
+Company: NEX
+Policy ID: NEX-W01
+Version: 1.0
+Effective date: 2026-01-01
+Title: Product warranty
+Business days: Monday–Friday; ignore holidays for this exercise. Count from the day after the triggering event. All dates/times IST.
+
+1. Laptop manufacturing defects are covered for 12 calendar months from invoice date, provided the claim is opened before the anniversary date.
+2. Coverage includes motherboard and power circuit defects confirmed by an authorised diagnostic record.
+3. Accidental impact, liquid ingress or unauthorised hardware modification causing the defect are excluded; cosmetic marks alone do not establish causation.
+4. Submit invoice, serial number, ticket and diagnostic findings. Missing documents trigger a request for evidence, not an automatic finding of misuse.
+5. Confirmed covered defects qualify for free repair; replacement if repair is not feasible. Warranty service has no mandatory customer payment for covered defects.
+6. Support acknowledges within 2 business days; provides a reasoned determination within 7 business days of complete evidence; internal review within 5 business days of escalation.

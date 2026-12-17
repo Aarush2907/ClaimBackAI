@@ -1,0 +1,15 @@
+{
+  "fictional": true,
+  "case_id": "CB05",
+  "company_id": "NEX",
+  "ticket_id": "TKT-CB05",
+  "customer_alias": "Fictional Customer CB05",
+  "as_of_date": "2026-11-09",
+  "complaint": "Customer seeks free warranty repair after spill.",
+  "requested_outcome": "Free repair",
+  "documents": [
+    "invoices/CB05.json",
+    "support_conversations/CB05.csv",
+    "complaints/CB05_diagnostic.txt"
+  ]
+}

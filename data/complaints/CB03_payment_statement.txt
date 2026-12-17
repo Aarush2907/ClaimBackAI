@@ -1,0 +1,5 @@
+FICTIONAL SUPPORTING RECORD
+Case: CB03
+Document ID: CB03-payment_statement
+Ticket: TKT-CB03
+TX-CB03-A INR 2499 settled 2026-11-02; TX-CB03-B INR 2499 settled 2026-11-02; both order ORD-CB03; no credit through 2026-11-12.

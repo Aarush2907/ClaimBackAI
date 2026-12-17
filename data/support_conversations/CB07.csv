@@ -1,0 +1,4 @@
+fictional,ticket_id,timestamp_ist,speaker,message
+true,TKT-CB07,2026-11-10T08:00+05:30,Customer,Internet stopped at 08:00; outage reported.
+true,TKT-CB07,2026-11-12T12:00+05:30,Agent,Service restored at 12:00.
+true,TKT-CB07,2026-11-13T09:00+05:30,Agent,No credit; outage allegedly lasted less than 24 hours.

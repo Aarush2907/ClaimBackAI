@@ -1,0 +1,5 @@
+FICTIONAL SUPPORTING RECORD
+Case: CB01
+Document ID: CB01-diagnostic
+Ticket: TKT-CB01
+Authorised inspection NX-D01: serial NX-CB01; manufacturing power circuit defect; no causal damage.

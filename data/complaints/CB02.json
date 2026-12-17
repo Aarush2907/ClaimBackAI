@@ -1,0 +1,16 @@
+{
+  "fictional": true,
+  "case_id": "CB02",
+  "company_id": "ORB",
+  "ticket_id": "TKT-CB02",
+  "customer_alias": "Fictional Customer CB02",
+  "as_of_date": "2026-11-09",
+  "complaint": "Approved refund remains unpaid.",
+  "requested_outcome": "Receive approved refund",
+  "documents": [
+    "invoices/CB02.json",
+    "support_conversations/CB02.csv",
+    "complaints/CB02_inspection.txt",
+    "complaints/CB02_payment_statement.txt"
+  ]
+}

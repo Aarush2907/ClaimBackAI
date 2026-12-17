@@ -1,0 +1,15 @@
+{
+  "fictional": true,
+  "document_id": "INV-CB07",
+  "company_id": "FIB",
+  "case_id": "CB07",
+  "customer_alias": "Fictional Customer CB07",
+  "invoice_date": "2026-11-01",
+  "order_id": "ORD-CB07",
+  "item": "Monthly broadband base plan",
+  "serial_number": null,
+  "amount_inr": 999,
+  "currency": "INR",
+  "payment_reference": "TX-CB07-A",
+  "subscription_active": true
+}

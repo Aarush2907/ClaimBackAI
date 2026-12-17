@@ -1,0 +1,4 @@
+fictional,ticket_id,timestamp_ist,speaker,message
+true,TKT-CB02,2026-10-23T09:00+05:30,Customer,Delivered 22 October; monitor defective.
+true,TKT-CB02,2026-10-26T12:00+05:30,Agent,Inspection confirmed defect; refund INR 11999 approved today.
+true,TKT-CB02,2026-11-06T14:00+05:30,Agent,Refund still pending; no credit reference.

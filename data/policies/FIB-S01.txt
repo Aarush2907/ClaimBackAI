@@ -1,0 +1,14 @@
+FICTIONAL TRAINING POLICY — NOT REAL TERMS OR LEGAL ADVICE
+Company: FIB
+Policy ID: FIB-S01
+Version: 1.0
+Effective date: 2026-01-01
+Title: Service outages and credits
+Business days: Monday–Friday; ignore holidays for this exercise. Count from the day after the triggering event. All dates/times IST.
+
+1. Continuous provider-side outage exceeding 24 hours qualifies for credit if the subscription is active and the outage is reported.
+2. Credit equals monthly base plan price divided by 30 multiplied by completed 24-hour outage periods, rounded to two decimals; tax excluded.
+3. Customer router faults and scheduled maintenance notified at least 48 hours in advance are excluded.
+4. Provide account invoice, ticket, start and restoration timestamps and network incident record; if evidence is missing request it.
+5. Apply verified credits to next invoice; support acknowledges within 2 business days and determines eligibility within 5 business days of complete evidence.
+6. Disputed credit or inconsistent support statements may be escalated to internal review, due within 5 business days.

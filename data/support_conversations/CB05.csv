@@ -1,0 +1,4 @@
+fictional,ticket_id,timestamp_ist,speaker,message
+true,TKT-CB05,2026-11-05T09:00+05:30,Customer,Spilled tea on laptop yesterday; stopped working.
+true,TKT-CB05,2026-11-06T10:00+05:30,Technician,Liquid corrosion caused board short.
+true,TKT-CB05,2026-11-09T11:00+05:30,Agent,Warranty excluded due to causal liquid damage.

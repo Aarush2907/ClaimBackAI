@@ -1,0 +1,26 @@
+[
+  {
+    "company_id": "NEX",
+    "name": "Nexora Electronics",
+    "sector": "Electronics manufacturer",
+    "country": "India",
+    "currency": "INR",
+    "fictional": true
+  },
+  {
+    "company_id": "ORB",
+    "name": "ShopOrbit",
+    "sector": "E-commerce marketplace",
+    "country": "India",
+    "currency": "INR",
+    "fictional": true
+  },
+  {
+    "company_id": "FIB",
+    "name": "FiberNova",
+    "sector": "Internet service provider",
+    "country": "India",
+    "currency": "INR",
+    "fictional": true
+  }
+]

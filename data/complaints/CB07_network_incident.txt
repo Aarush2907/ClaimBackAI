@@ -1,0 +1,5 @@
+FICTIONAL SUPPORTING RECORD
+Case: CB07
+Document ID: CB07-network_incident
+Ticket: TKT-CB07
+Provider incident FN-07: start 2026-11-10 08:00 IST; restoration 2026-11-12 12:00 IST; unplanned provider-side failure; active account; no router fault. Next invoice 2026-12-01 not yet issued.

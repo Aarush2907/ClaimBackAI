@@ -1,0 +1,3 @@
+fictional,ticket_id,timestamp_ist,speaker,message
+true,TKT-CB04,2026-11-08T09:00+05:30,Customer,Delivered yesterday; charging port not working.
+true,TKT-CB04,2026-11-09T11:00+05:30,Agent,Inspection confirms delivered defect; replacement in stock.

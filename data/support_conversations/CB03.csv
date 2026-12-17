@@ -1,0 +1,4 @@
+fictional,ticket_id,timestamp_ist,speaker,message
+true,TKT-CB03,2026-11-02T13:00+05:30,Customer,Two debits for same order.
+true,TKT-CB03,2026-11-03T10:00+05:30,Agent,Both references verified settled; duplicate refund accepted.
+true,TKT-CB03,2026-11-12T12:00+05:30,Agent,Refund not initiated.

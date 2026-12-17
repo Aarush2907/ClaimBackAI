@@ -1,0 +1,4 @@
+fictional,ticket_id,timestamp_ist,speaker,message
+true,TKT-CB01,2026-11-02T10:00+05:30,Customer,Laptop will not power on; requesting warranty repair.
+true,TKT-CB01,2026-11-03T11:00+05:30,Technician,Motherboard power circuit defect confirmed; no liquid or impact damage; cosmetic lid scratch unrelated.
+true,TKT-CB01,2026-11-04T15:00+05:30,Agent,Rejected because any scratch voids warranty.
