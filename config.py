@@ -1,6 +1,24 @@
-"""Load environment settings and configure the model.
+import os
+from dotenv import load_dotenv
+from langchain_groq import ChatGroq
 
-Starter module: no implementation is supplied.
-"""
+def load_settings():
+    load_dotenv()
+    api_key = os.getenv("GROQ_API_KEY")
+    if not api_key:
+        raise ValueError("API KEY NOT FOUND!")
+    model = os.getenv("GROQ_MODEL" , "openai/gpt-oss-120b")
 
-# TODO: load_settings() -> settings; create_llm(settings) -> chat model. Validate missing key and choose model without exposing secrets.
+    return api_key, model
+
+def create_llm():
+
+    api_key , model = load_settings()
+    llm = ChatGroq(model=model, api_key=api_key, temperature=0.1)
+
+    return llm
+
+if __name__ == "__main__":
+    llm = create_llm()
+    response = llm.invoke("This is a testing connection prompt")
+    print(response.content)
